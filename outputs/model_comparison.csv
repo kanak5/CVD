@@ -1,0 +1,5 @@
+model,cv_auc,cv_std,seconds,best_params
+LogisticRegression,0.9283,0.0386,4.7,"{'clf__C': 0.5342937261279778, 'clf__class_weight': None}"
+RandomForest,0.9338,0.0277,32.8,"{'clf__max_depth': 12, 'clf__max_features': 'sqrt', 'clf__min_samples_leaf': 2, 'clf__n_estimators': 566}"
+GradientBoosting,0.9324,0.0317,32.3,"{'clf__learning_rate': 0.028180680291847244, 'clf__max_depth': 2, 'clf__n_estimators': 191, 'clf__subsample': 0.7760609974958406}"
+SVM,0.9254,0.036,67.4,"{'clf__estimator__C': 1.7018418817029164, 'clf__estimator__gamma': 0.037183641805732096}"

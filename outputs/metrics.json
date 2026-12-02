@@ -1,0 +1,21 @@
+{
+  "threshold": 0.5014,
+  "accuracy": 0.9076,
+  "precision": 0.8972,
+  "recall_sensitivity": 0.9412,
+  "specificity": 0.8659,
+  "f1": 0.9187,
+  "roc_auc": 0.9338,
+  "roc_auc_95ci": [
+    0.8928,
+    0.9673
+  ],
+  "pr_auc": 0.9314,
+  "brier": 0.097,
+  "confusion": {
+    "tn": 71,
+    "fp": 11,
+    "fn": 6,
+    "tp": 96
+  }
+}
